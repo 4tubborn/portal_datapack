@@ -1,0 +1,1 @@
+tp @n[tag=portal.teleporting] ~ ~ ~

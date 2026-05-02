@@ -6,6 +6,14 @@
                 "entity": {
                     "type": "interaction",
                     "nbt": {"Tags":["portal.interaction"]}
+                },
+                "player": {
+                    "type_specific": {
+                        "type": "player",
+                        "advancements": {
+                            "portal_gun:gun_init": true
+                        }
+                    }
                 }
             }
         }

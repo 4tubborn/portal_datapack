@@ -1,5 +1,4 @@
-execute if entity @s[tag=portal.in_blue] as @n[type=item_display,tag=portal.orange_portal] run function portal:teleport/get_exit_normal
-execute if entity @s[tag=portal.in_orange] as @n[type=item_display,tag=portal.blue_portal] run function portal:teleport/get_exit_normal
+execute as @n[type=item_display,tag=portal.exit_portal] run function portal:teleport/get_exit_normal
 
 # X分量
 scoreboard players operation #new_perp_x portal.motion = #vector.dot_product portal.math.output

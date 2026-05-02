@@ -3,17 +3,17 @@
         "right_click":{
             "trigger": "player_interacted_with_entity",
             "conditions": {
-                "item": {
-                    "items": "recovery_compass",
-                    "components": {
-                        "custom_data": {
-                            "portal_gun":true
-                        }
-                    }
-                },
                 "entity": {
                     "type": "interaction",
                     "nbt": {"Tags":["portal.interaction"]}
+                },
+                "player": {
+                    "type_specific": {
+                        "type": "player",
+                        "advancements": {
+                            "portal_gun:gun_init": true
+                        }
+                    }
                 }
             }
         }

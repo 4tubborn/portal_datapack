@@ -5,6 +5,7 @@
         "text_display",
         "marker",
         "painting",
-        "item_frame"
+        "item_frame",
+        "glow_item_frame"
     ]
 }

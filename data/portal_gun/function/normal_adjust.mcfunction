@@ -1,5 +1,5 @@
 #execute if data storage bs:out {raycast:{hit_normal:[1,0,0]}} run say yes
-tellraw @a {score:{name:"$raycast.hit_face","objective":"bs.lambda"}}
+#tellraw @a ["face: ",{score:{name:"$raycast.hit_face","objective":"bs.lambda"}}]
 
 execute if score $raycast.hit_face bs.lambda matches 5 run return run execute positioned ~0.05 ~ ~0.5 run function portal:create_portal/rotation/px
 execute if score $raycast.hit_face bs.lambda matches 4 run return run execute positioned ~0.95 ~ ~0.5 run function portal:create_portal/rotation/nx

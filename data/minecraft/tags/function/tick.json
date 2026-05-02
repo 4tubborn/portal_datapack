@@ -1,6 +1,5 @@
 {
     "values": [
-        "portal:tick/main",
-        "portal_gun:tick"
+        "portal:tick/main"
     ]
 }

@@ -1,22 +1,16 @@
+#执行者为被传送的实体
 tag @s add portal.teleporting
 
-execute unless entity @n[type=item_display,tag=portal.blue_portal] unless entity @n[type=item_display,tag=portal.orange_portal] run return fail
+#execute unless entity @n[type=item_display,tag=portal.blue_portal] unless entity @n[type=item_display,tag=portal.orange_portal] run return fail
 
 #attribute @s fall_damage_multiplier base set 0
 
-execute if entity @n[type=item_display,distance=..1,tag=portal.blue_portal] run tag @s add portal.in_blue
-execute if entity @n[type=item_display,distance=..1,tag=portal.orange_portal] run tag @s add portal.in_orange
+execute if entity @n[type=item_display,distance=..1,tag=portal.blue_portal] run function portal:teleport/tag/in_blue
+execute if entity @n[type=item_display,distance=..1,tag=portal.orange_portal] run function portal:teleport/tag/in_orange
 
-function portal:teleport/decompose_motion
+execute as @n[type=item_display,tag=portal.exit_portal] at @s run function portal:teleport/set_pos/
 
-#summon text_display ~ ~ ~ {Tags:["portal.tmp"]}
-#ride @s mount @n[type=text_display,distance=..1,tag=portal.tmp]
-execute if entity @s[tag=portal.in_blue] as @n[type=item_display,tag=portal.orange_portal] at @s run function portal:teleport/set_pos/
-execute if entity @s[tag=portal.in_orange] as @n[type=item_display,tag=portal.blue_portal] at @s run function portal:teleport/set_pos/
-
-#execute on vehicle run kill @s
-
-#summon armor_stand ~ ~ ~
+execute as @n[type=item_display,predicate=portal:portal,distance=..1] run function portal:teleport/decompose_motion
 
 function portal:teleport/calc_vel
 
@@ -29,6 +23,7 @@ execute as @s[type=!player] run function portal:teleport/set_motion/other
 tag @s remove portal.in_blue
 tag @s remove portal.in_orange
 tag @s remove portal.teleporting
+tag @n[type=item_display,tag=portal.exit_portal] remove portal.exit_portal
 #冷却
 tag @s add portal.not_teleport
 tag @s add portal.not_leave_portal

@@ -1,1 +1,1 @@
-give @s recovery_compass[custom_data={portal_gun:true}]
+loot give @s loot portal_gun:portal_gun

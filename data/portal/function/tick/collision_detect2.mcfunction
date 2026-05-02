@@ -1,1 +1,0 @@
-return run execute as @n[type=item_display,predicate=portal:portal,distance=..2] unless function portal:tick/collision_detect run return 1

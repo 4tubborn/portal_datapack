@@ -9,9 +9,9 @@ scoreboard players operation #vector.dot_product.u.2 portal.math.input = @s port
 #execute store result score #vector.dot_product.u.1 portal.math.input run data get entity @s Motion[1] 1000
 #execute store result score #vector.dot_product.u.2 portal.math.input run data get entity @s Motion[2] 1000
 
-scoreboard players operation #vector.dot_product.v.0 portal.math.input = @n[type=item_display,predicate=portal:portal,distance=..1] portal.normal_x
-scoreboard players operation #vector.dot_product.v.1 portal.math.input = @n[type=item_display,predicate=portal:portal,distance=..1] portal.normal_y
-scoreboard players operation #vector.dot_product.v.2 portal.math.input = @n[type=item_display,predicate=portal:portal,distance=..1] portal.normal_z
+scoreboard players operation #vector.dot_product.v.0 portal.math.input = @s portal.normal_x
+scoreboard players operation #vector.dot_product.v.1 portal.math.input = @s portal.normal_y
+scoreboard players operation #vector.dot_product.v.2 portal.math.input = @s portal.normal_z
 
 # Perform dot product operation （V_entity 点乘 N）
 function portal:math/vector/dot_product

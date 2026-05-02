@@ -1,5 +1,7 @@
 scoreboard objectives add num dummy
 scoreboard players set #1000 num 1000
+scoreboard players set #10000 num 10000
+scoreboard players set #100000 num 100000
 scoreboard players set #1000000 num 1000000
 scoreboard players set #1 num 1
 scoreboard players set #-1 num -1

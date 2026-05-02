@@ -5,6 +5,7 @@
             "condition": "entity_properties",
             "entity": "this",
             "predicate": {
+                "type":"item_display",
                 "nbt": {
                     "Tags":["portal.blue_portal"]
                 }
@@ -14,6 +15,7 @@
             "condition": "entity_properties",
             "entity": "this",
             "predicate": {
+                "type":"item_display",
                 "nbt": {
                     "Tags":["portal.orange_portal"]
                 }
