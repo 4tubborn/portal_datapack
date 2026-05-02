@@ -12,6 +12,19 @@
                             "tag": {
                                 "portal_gun":true
                             }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": {
+                                "text":"Portal Gun",
+                                "italic": false
+                            }
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "rarity": "rare"
+                            }
                         }
                     ]
                 }

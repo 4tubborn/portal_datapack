@@ -13,7 +13,7 @@ execute as @e[tag=portal.not_teleport,tag=!portal.not_leave_portal] run function
 
 #若实体在portal附近则保存其Motion
 execute \
- positioned as @e[type=item_display,predicate=portal:portal] as @e[distance=..2,tag=!portal.not_teleport,type=!#portal:cannot_teleport,limit=50] \
+ positioned as @e[type=item_display,predicate=portal:portal] as @e[distance=..4,tag=!portal.not_teleport,type=!#portal:cannot_teleport,limit=50] \
 run function portal:tick/store_motion
 #临时的防止摔落伤害的办法
 #execute as @e[type=!#portal:cannot_teleport] run attribute @s fall_damage_multiplier base set 0
