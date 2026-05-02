@@ -1,0 +1,27 @@
+{
+    "criteria": {
+        "tick":{
+            "trigger": "tick",
+            "conditions": {
+                "player": {
+                    "slots": {
+                        "weapon.mainhand": {
+                            "items": "recovery_compass",
+                            "components": {
+                                "custom_data": {"portal_gun":true}
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "tick"
+        ]
+    ],
+    "rewards": {
+        "function": "portal_gun:left_click/init"
+    }
+}

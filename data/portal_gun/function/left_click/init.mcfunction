@@ -1,0 +1,1 @@
+summon interaction ~ ~-5 ~ {Tags:["portal.interaction"],height:10,width:10}

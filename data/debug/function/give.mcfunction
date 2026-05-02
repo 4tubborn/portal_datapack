@@ -1,0 +1,1 @@
+give @s stick[custom_data={portal_debug_stick:true},consumable={}]

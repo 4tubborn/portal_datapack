@@ -1,0 +1,1 @@
+return run function #bs.hitbox:is_in_entity

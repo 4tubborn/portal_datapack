@@ -1,0 +1,29 @@
+{
+    "criteria": {
+        "right_click":{
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+                "item": {
+                    "items": "recovery_compass",
+                    "components": {
+                        "custom_data": {
+                            "portal_gun":true
+                        }
+                    }
+                },
+                "entity": {
+                    "type": "interaction",
+                    "nbt": {"Tags":["portal.interaction"]}
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "right_click"
+        ]
+    ],
+    "rewards": {
+        "function": "portal_gun:orange/"
+    }
+}

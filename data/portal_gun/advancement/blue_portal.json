@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "left_click":{
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "interaction",
+                    "nbt": {"Tags":["portal.interaction"]}
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "left_click"
+        ]
+    ],
+    "rewards": {
+        "function": "portal_gun:blue/"
+    }
+}

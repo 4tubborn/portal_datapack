@@ -1,0 +1,25 @@
+{
+    "criteria": {
+        "right_click":{
+            "trigger": "consume_item",
+            "conditions": {
+                "item": {
+                    "items": "recovery_compass",
+                    "components": {
+                        "custom_data": {
+                            "portal_gun":true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "right_click"
+        ]
+    ],
+    "rewards": {
+        "function": "portal_gun:orange/"
+    }
+}

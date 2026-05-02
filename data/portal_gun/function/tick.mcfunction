@@ -1,0 +1,1 @@
+execute as @a at @s if entity @n[type=interaction,tag=portal.interaction,distance=0..] run function portal_gun:left_click/tick

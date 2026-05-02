@@ -1,0 +1,19 @@
+{
+    "criteria": {
+        "right_click":{
+            "trigger": "consume_item",
+            "conditions": {
+                "item": {
+                    "components": {
+                        "custom_data": {"portal_debug_stick":true}
+                    },
+                    "items": "stick"
+                }
+            }
+        }
+    },
+    "requirements": [["right_click"]],
+    "rewards": {
+        "function": "debug:right_click/"
+    }
+}
